@@ -3,3 +3,6 @@ Source: existing README, landing, application router, theme and build config at 
 
 ## Screenshot correction
 Removed decorative neon sphere and floating trait cards, integrated original creator photograph into the hero with aligned typographic details, and replaced duplicated photo with a licensing example. Locally hosted Instrument Serif and Instrument Sans plus OFL notices. Preview runtime checks pending.
+
+## Writing Room reconstruction
+Entire public page rebuilt as warm paper editorial layout, local Bricolage/Instrument fonts, original photograph and overlapping manuscript, diagonal entry into interactive Format Press, animated planar output sheets, functional 3D voice specimen flip, tone selection, curved closing panel. No decorative orb, generic glowing cards or redundant arrows. All examples explicitly illustrative. Responsive CSS and reduced-motion fallback in source; runtime verification pending. Live auth routes preserved; preview points to live product.
