@@ -12,3 +12,6 @@ Six generated photographic crops integrated as individual JPEG assets: conversat
 
 ## Edge-led, unboxed composition
 Removed universal centered width constraint, card-like photo framing, solid lavender section band, stacked decorative paper, background stage around voice flip, boxed marketplace and team panels. Hero bleeds right; recording photograph bleeds left and overlaps the actual output; voice portraits select the full-image flip surface; marketplace uses staggered editorial photography and unboxed text; team photo reaches the right edge. Shared paper canvas, asymmetrical layout, whitespace, functional controls and readable output sheets retained. Source-level responsive rules only; visual verification pending.
+
+## Organic silhouette revision
+User explicitly rejected square-heavy shapes even after removing wrappers. Introduced asymmetrical elliptical photo crop and orbit, organic background ribbons, unframed text compositions, round photo-based 3D flip, circular portrait selector, overlapping irregular portrait collage, curved team image edge and curved closing background. Existing seven original photographs and meaningful controls remain; no new stock or placeholder imagery. Native CSS, no animation dependency; source-level checks only until rendered review.
