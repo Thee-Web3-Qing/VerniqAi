@@ -6,3 +6,6 @@ Removed decorative neon sphere and floating trait cards, integrated original cre
 
 ## Writing Room reconstruction
 Entire public page rebuilt as warm paper editorial layout, local Bricolage/Instrument fonts, original photograph and overlapping manuscript, diagonal entry into interactive Format Press, animated planar output sheets, functional 3D voice specimen flip, tone selection, curved closing panel. No decorative orb, generic glowing cards or redundant arrows. All examples explicitly illustrative. Responsive CSS and reduced-motion fallback in source; runtime verification pending. Live auth routes preserved; preview points to live product.
+
+## Original imagery expansion
+Six generated photographic crops integrated as individual JPEG assets: conversational, analytical and playful creator portraits; notebook; recording session; team. The specimen's front now changes actual portrait with style selection; removed decorative Aa and empty letter V. Format Press overlaps a recording photograph and readable output, notebook illustrates source idea, team and marketplace have photo-led compositions. Portraits are fictional examples, not actual users or verified marketplace listings. All images are project-local, total new JPEG bytes 256,091. Source verified; device visual checks pending.
