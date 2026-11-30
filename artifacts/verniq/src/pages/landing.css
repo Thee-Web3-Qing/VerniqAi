@@ -151,3 +151,44 @@
 .vq-faq{padding-block:15px 55px}.vq-questions details{border-top:1px solid var(--line)}.vq-questions details:last-child{border-bottom:1px solid var(--line)}
 @media(max-width:900px){.vq-format-list{grid-template-columns:1fr}.vq-trait-list{grid-template-columns:1fr}.vq-anatomy,.vq-ownership,.vq-feed-spread,.vq-faq{gap:28px}}
 @media(max-width:650px){.vq-format-list,.vq-press-controls .vq-format-list{grid-template-columns:1fr 1fr;gap:4px}.vq-format-list button{font-size:12px;grid-template-columns:15px minmax(0,1fr) auto}.vq-anatomy,.vq-ownership,.vq-feed-spread,.vq-faq{grid-template-columns:1fr;gap:15px;padding-block:20px 30px}.vq-trait-list{grid-template-columns:1fr 1fr;gap:13px}.vq-trait-list dt{font-size:16px}.vq-trait-list dd{font-size:13px}.vq-language-spread{grid-template-columns:1fr;gap:10px;padding-block:14px 32px}.vq-language-copy{padding-inline:var(--edge)}.vq-language-art{min-height:240px;margin-inline:var(--edge)}.vq-language-num{font-size:116px}.vq-language-word{font-size:27px}.vq-ownership p{margin-bottom:5px}.vq-network-list p{font-size:17px}.vq-feed-example{padding:28px 22px}.vq-faq{padding-bottom:35px}.vq-questions summary{font-size:14px}}
+
+/* Screenshot correction: bound all functional content to the usable viewport.
+   Replace decorative language graphic with a real, accessible example selector. */
+.vq-landing{width:100%;max-width:100%;min-width:0}
+.vq-landing section,.vq-landing .vq-shell{min-width:0;max-width:100%}
+.vq-lab>.vq-shell{width:100%;padding-inline:var(--edge);margin:0}
+.vq-lab-head{margin:0 0 24px;grid-template-columns:minmax(0,1fr) minmax(0,.7fr)}
+.vq-lab:before{inset:12% -4% 3% -7%;transform:rotate(-1.5deg);border-radius:0 45% 30% 0 / 0 20% 25% 0}
+.vq-press{width:100%;min-width:0;max-width:100%;display:grid;grid-template-columns:minmax(0, 0.83fr) minmax(0,1.55fr);gap:clamp(24px,4vw,62px);align-items:start}
+.vq-press-controls{grid-column:1;grid-row:1;padding:0;min-width:0;max-width:100%;gap:12px}
+.vq-press-controls>*{min-width:0;max-width:100%}
+.vq-press-scene{grid-column:2;grid-row:1;display:grid;grid-template-columns:minmax(0,.48fr) minmax(0,1fr);gap:0;align-items:center;min-height:0;min-width:0;max-width:100%;width:100%;padding:0;isolation:isolate}
+.vq-press-photo{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:.68;max-height:340px;border-radius:50% 42% 40% 48% / 40% 47% 45% 50%;overflow:hidden;grid-column:1;grid-row:1;z-index:0}
+.vq-press-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:45% center}
+.vq-output-sheet{grid-column:2;grid-row:1;width:auto;min-width:0;max-width:100%;min-height:0;margin-left:-12px;padding:15px 0 15px 21px;background:none;box-shadow:none;align-self:center;z-index:1;overflow-wrap:anywhere}
+.vq-output-sheet:before{inset:-6px -6px -6px 0;border-radius:34px 11px 28px 18px;background:var(--paper)}
+.vq-output-sheet h3{font-size:clamp(23px,2.5vw,32px);margin-top:13px}
+.vq-output-sheet>p{font:400 clamp(16px,1.35vw,19px)/1.62 "Instrument Sans",sans-serif;letter-spacing:0;margin:10px 0 12px}
+.vq-sheet-heading,.vq-sheet-end{font-size:10px;flex-wrap:wrap;gap:6px}
+.vq-sheet-end button{font-size:12px;flex-shrink:1}
+.vq-format-list,.vq-press-controls .vq-format-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.vq-format-list button{min-width:0;max-width:100%;grid-template-columns:16px minmax(0,1fr) 10px;white-space:normal;overflow-wrap:anywhere;font-size:12px;padding:8px}
+.vq-format-list button[aria-pressed=true]{padding-inline:8px}
+.vq-input-paper{grid-template-columns:64px minmax(0,1fr)}.vq-input-paper p{font-size:20px}
+.vq-language-spread{padding:26px var(--edge) 42px;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,6vw,90px);align-items:start}
+.vq-language-copy{padding:0;min-width:0}.vq-language-art{display:block;position:relative;min-height:0;margin:0;padding:0;min-width:0;color:var(--ink)}
+.vq-language-art:before{display:none}
+.vq-language-top{display:flex;gap:13px;align-items:end;line-height:1;margin-bottom:13px}
+.vq-language-top>.vq-language-num{font:650 clamp(42px,5vw,66px)/.92 Bricolage,sans-serif;letter-spacing:-.05em;color:#76528b}
+.vq-language-top>span:last-child{font-size:12px;font-weight:600;line-height:1.2;color:var(--muted)}
+.vq-language-switch{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.vq-language-switch button{min-height:44px;border:0;border-radius:99px;background:none;color:var(--ink);padding:8px 11px;font-size:13px}
+.vq-language-switch button[aria-pressed=true]{background:var(--plum);color:var(--paper)}
+.vq-language-reading{position:relative;padding:2px 0 6px}
+.vq-language-reading .vq-kicker{font-size:9px;color:var(--muted)}
+.vq-language-reading blockquote{font:400 clamp(27px,3vw,38px)/1.15 "Instrument Serif",serif;letter-spacing:0;margin:11px 0;color:var(--ink);overflow-wrap:anywhere}
+.vq-language-reading small{display:block;color:var(--muted);font-size:11px;line-height:1.5;max-width:43ch}
+@media(max-width:1050px){.vq-press{grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:22px}.vq-press-scene{grid-template-columns:minmax(0,.4fr) minmax(0,1fr)}.vq-format-list,.vq-press-controls .vq-format-list{grid-template-columns:1fr}.vq-output-sheet{padding-left:17px}}
+@media(max-width:800px){.vq-lab-head{grid-template-columns:1fr}.vq-press{display:flex;flex-direction:column;gap:24px}.vq-press-controls,.vq-press-scene{width:100%;padding:0}.vq-format-list,.vq-press-controls .vq-format-list{grid-template-columns:repeat(2,minmax(0,1fr))}.vq-press-scene{display:grid;grid-template-columns:minmax(0,.48fr) minmax(0,1fr)}.vq-press-photo{max-height:290px}.vq-output-sheet{padding-left:17px}.vq-language-spread{grid-template-columns:1fr;gap:20px}.vq-language-top>.vq-language-num{font-size:48px}}
+@media(max-width:480px){.vq-lab>.vq-shell{padding-inline:var(--edge)}.vq-press-scene{display:flex;flex-direction:column;gap:0;align-items:stretch}.vq-press-photo{width:64%;aspect-ratio:1.3;max-height:180px;align-self:start}.vq-output-sheet{margin:-24px 0 0 12px;padding:15px;min-width:0;max-width:calc(100% - 12px)}.vq-output-sheet:before{inset:0;border-radius:23px 5px 23px 5px}.vq-output-sheet>p{font-size:16px;line-height:1.6}.vq-format-list button{font-size:12px}.vq-language-reading blockquote{font-size:29px}}
+@media(prefers-reduced-motion:reduce){.vq-output-sheet{animation:none}}
