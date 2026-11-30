@@ -9,3 +9,6 @@ Entire public page rebuilt as warm paper editorial layout, local Bricolage/Instr
 
 ## Original imagery expansion
 Six generated photographic crops integrated as individual JPEG assets: conversational, analytical and playful creator portraits; notebook; recording session; team. The specimen's front now changes actual portrait with style selection; removed decorative Aa and empty letter V. Format Press overlaps a recording photograph and readable output, notebook illustrates source idea, team and marketplace have photo-led compositions. Portraits are fictional examples, not actual users or verified marketplace listings. All images are project-local, total new JPEG bytes 256,091. Source verified; device visual checks pending.
+
+## Edge-led, unboxed composition
+Removed universal centered width constraint, card-like photo framing, solid lavender section band, stacked decorative paper, background stage around voice flip, boxed marketplace and team panels. Hero bleeds right; recording photograph bleeds left and overlaps the actual output; voice portraits select the full-image flip surface; marketplace uses staggered editorial photography and unboxed text; team photo reaches the right edge. Shared paper canvas, asymmetrical layout, whitespace, functional controls and readable output sheets retained. Source-level responsive rules only; visual verification pending.
