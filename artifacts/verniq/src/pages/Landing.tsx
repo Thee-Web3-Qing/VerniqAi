@@ -1,252 +1,30 @@
+import { useState } from "react";
 import { useLocation } from "wouter";
-import { Check, Mic, Users, ToggleRight, ArrowRight } from "lucide-react";
-
-export default function Landing() {
-  const [, setLocation] = useLocation();
-  return (
-    <div className="relative">
-      {/* Hero */}
-      <div className="w-full px-6 md:px-10 lg:px-16 pt-20 pb-24">
-        <div className="inline-flex items-center gap-2 text-muted-foreground text-xs font-mono mb-10 font-bold tracking-widest uppercase border border-border bg-card px-3 py-1 rounded-full">
-          <span className="w-2 h-2 rounded-full bg-primary flex-shrink-0"></span>
-          VOICE DNA · MARKETPLACE · V0.1 BETA
-        </div>
-
-        <div className="grid md:grid-cols-2 gap-12 items-end">
-          <div>
-            <h1 className="text-6xl md:text-7xl lg:text-8xl font-sans font-black tracking-tighter leading-[1.0] mb-8">
-              One idea.<br/><span className="text-primary">Your voice.</span><br/>Every platform.
-            </h1>
-            <p className="text-lg text-muted-foreground leading-relaxed max-w-lg mb-8">
-              Verniq learns how you write or speak, then repurposes any idea into TikTok
-              scripts and Twitter threads that sound like <em>you</em> — not generic AI.
-              New to content? Borrow a creator's proven voice from the marketplace and
-              learn as you ship.
-            </p>
-            
-            <div className="flex flex-wrap gap-2 mb-8">
-              <span className="text-xs font-bold border border-border px-3 py-1 bg-card rounded-none">📱 TikTok Creators</span>
-              <span className="text-xs font-bold border border-border px-3 py-1 bg-card rounded-none">🐦 Twitter Writers</span>
-              <span className="text-xs font-bold border border-border px-3 py-1 bg-card rounded-none">🎙 Podcasters</span>
-              <span className="text-xs font-bold border border-border px-3 py-1 bg-card rounded-none">🧠 Coaches</span>
-              <span className="text-xs font-bold border border-border px-3 py-1 bg-card rounded-none">📣 Marketers</span>
-            </div>
-            
-          </div>
-          <div className="flex flex-col gap-6 md:items-start md:justify-end md:pb-2">
-            <div className="flex flex-col md:flex-row gap-4 w-full">
-              <button
-                data-testid="button-get-started"
-                onClick={() => setLocation("/auth#signup")}
-                className="w-full md:w-auto bg-primary text-primary-foreground hover:bg-primary/90 px-8 py-4 rounded-none font-bold text-base tracking-wide transition-all flex items-center justify-center gap-2"
-              >
-                Create your voice DNA <ArrowRight className="w-4 h-4" />
-              </button>
-              <button
-                onClick={() => setLocation("/creators")}
-                className="w-full md:w-auto bg-transparent text-foreground border border-border hover:border-primary/50 hover:bg-secondary/30 px-8 py-4 rounded-none font-bold text-base tracking-wide transition-all flex items-center justify-center gap-2"
-              >
-                Browse creator voices <ArrowRight className="w-4 h-4" />
-              </button>
-            </div>
-            
-            <div className="border border-border bg-card p-6 w-full rounded-none">
-              <div className="text-xs font-mono font-bold text-primary mb-4 tracking-widest">FREE DURING EARLY ACCESS</div>
-              <div className="flex justify-between items-center mb-2">
-                <span className="font-bold">Voice DNA</span>
-                <span className="font-mono text-muted-foreground">Unlimited</span>
-              </div>
-              <div className="flex justify-between items-center mb-2">
-                <span className="font-bold">TikTok Scripts</span>
-                <span className="font-mono text-muted-foreground">Unlimited</span>
-              </div>
-              <div className="flex justify-between items-center mb-4">
-                <span className="font-bold">Twitter Threads</span>
-                <span className="font-mono text-muted-foreground">Unlimited</span>
-              </div>
-              <p className="text-xs text-muted-foreground">After launch, limits apply. Build your voice before then.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      {/* How It Works */}
-      <div className="border-t border-border bg-background">
-        <div className="w-full px-6 md:px-10 lg:px-16 py-24">
-          <div className="text-xs font-mono font-bold tracking-widest text-muted-foreground uppercase mb-12">
-            HOW IT WORKS
-          </div>
-          
-          <div className="grid md:grid-cols-3 gap-12">
-            <div>
-              <h3 className="text-xl font-black mb-4">01. Teach it your voice</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Paste samples of your writing or drop a video URL. We transcribe, analyze your tone, pacing, and signature phrases.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-black mb-4">02. Give it an idea</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                One rough sentence. A tweet you saw. A thought in the shower. Verniq turns it into platform-ready content.
-              </p>
-            </div>
-            <div>
-              <h3 className="text-xl font-black mb-4">03. Publish in your voice</h3>
-              <p className="text-muted-foreground leading-relaxed">
-                Get a TikTok hook + script and a Twitter thread. Both sound unmistakably like you — not generic AI.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      {/* Visual Preview Section */}
-      <div className="border-t border-border bg-background py-24">
-        <div className="w-full px-6 md:px-10 lg:px-16">
-           <div className="grid md:grid-cols-2 gap-8">
-              {/* TikTok Card */}
-              <div className="border border-border bg-card p-8 rounded-none">
-                 <div className="text-xs font-mono font-bold text-muted-foreground mb-6 uppercase tracking-widest flex justify-between">
-                   <span>TIKTOK SCRIPT</span>
-                   <span className="text-primary bg-primary/10 px-2 py-0.5">Voice Match: 94%</span>
-                 </div>
-                 <div className="space-y-4 font-sans text-sm">
-                   <div>
-                     <span className="font-bold block mb-1">Hook:</span>
-                     <p>"Nobody tells you this about building in public..."</p>
-                   </div>
-                   <div className="py-2 opacity-50 space-y-2">
-                     <div className="h-4 bg-muted w-full rounded-none"></div>
-                     <div className="h-4 bg-muted w-5/6 rounded-none"></div>
-                     <div className="h-4 bg-muted w-4/6 rounded-none"></div>
-                   </div>
-                   <div>
-                     <span className="font-bold block mb-1">CTA:</span>
-                     <p>"If this hit different, follow for part 2"</p>
-                   </div>
-                 </div>
-              </div>
-              
-              {/* Twitter Thread Card */}
-              <div className="border border-border bg-card p-8 rounded-none">
-                 <div className="text-xs font-mono font-bold text-muted-foreground mb-6 uppercase tracking-widest">
-                   TWITTER THREAD — 6 TWEETS
-                 </div>
-                 <div className="space-y-4 font-sans text-sm">
-                   <div className="flex gap-4">
-                     <span className="font-mono text-muted-foreground">1/</span>
-                     <p>Nobody tells you this about building in public. It's not just about sharing revenue numbers...</p>
-                   </div>
-                   <div className="flex gap-4 opacity-50">
-                     <span className="font-mono text-muted-foreground">2/</span>
-                     <div className="flex-1 space-y-2 pt-1">
-                       <div className="h-4 bg-muted w-full rounded-none"></div>
-                       <div className="h-4 bg-muted w-3/4 rounded-none"></div>
-                     </div>
-                   </div>
-                   <div className="flex gap-4 opacity-50">
-                     <span className="font-mono text-muted-foreground">3/</span>
-                     <div className="flex-1 space-y-2 pt-1">
-                       <div className="h-4 bg-muted w-5/6 rounded-none"></div>
-                     </div>
-                   </div>
-                   <div className="pt-4 border-t border-border mt-4">
-                     <span className="text-primary font-bold">View full thread →</span>
-                   </div>
-                 </div>
-              </div>
-           </div>
-        </div>
-      </div>
-
-      {/* For beginners / For creators */}
-      <div className="border-t border-border">
-        <div className="w-full px-6 md:px-10 lg:px-16">
-          <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-border">
-            {/* For beginners */}
-            <div className="py-24 md:pr-16">
-              <div className="text-xs font-mono font-bold tracking-widest text-muted-foreground uppercase mb-6">
-                For beginners
-              </div>
-              <h2 className="text-4xl font-sans font-black tracking-tight mb-4 leading-tight">
-                Don't have a voice yet?<br />Borrow one that works.
-              </h2>
-              <p className="text-muted-foreground leading-relaxed mb-8">
-                Just starting out? Pick a creator from the marketplace whose style
-                matches the kind of content you want to make. Generate in their voice
-                while you find your own — and see exactly what makes great content tick.
-              </p>
-              <ul className="space-y-4">
-                <li className="flex items-start gap-3 text-sm text-foreground font-medium">
-                  <Check className="w-5 h-5 text-primary flex-shrink-0" />
-                  One-click generate in any premium creator's voice
-                </li>
-                <li className="flex items-start gap-3 text-sm text-foreground font-medium">
-                  <Check className="w-5 h-5 text-primary flex-shrink-0" />
-                  See the exact hook, structure, and CTA they use
-                </li>
-                <li className="flex items-start gap-3 text-sm text-foreground font-medium">
-                  <Check className="w-5 h-5 text-primary flex-shrink-0" />
-                  Graduate to your own DNA whenever you're ready
-                </li>
-              </ul>
-            </div>
-
-            {/* For creators */}
-            <div className="py-24 md:pl-16">
-              <div className="text-xs font-mono font-bold tracking-widest text-muted-foreground uppercase mb-6">
-                For creators
-              </div>
-              <h2 className="text-4xl font-sans font-black tracking-tight mb-4 leading-tight">
-                Already have a voice?<br />License it.
-              </h2>
-              <p className="text-muted-foreground leading-relaxed mb-8">
-                Upload your Voice DNA, flip a switch, and become a premium voice in the
-                marketplace. Earn whenever beginners generate in your style. Your bio,
-                niche, and signature phrases stay attached to every output.
-              </p>
-              <ul className="space-y-4">
-                <li className="flex items-start gap-3 text-sm text-foreground font-medium">
-                  <Mic className="w-5 h-5 text-primary flex-shrink-0" />
-                  3-minute onboarding from writing or a talking-head video
-                </li>
-                <li className="flex items-start gap-3 text-sm text-foreground font-medium">
-                  <Users className="w-5 h-5 text-primary flex-shrink-0" />
-                  Public creator page with bio + niche + sample outputs
-                </li>
-                <li className="flex items-start gap-3 text-sm text-foreground font-medium">
-                  <ToggleRight className="w-5 h-5 text-primary flex-shrink-0" />
-                  You stay in control — toggle public off any time
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-      
-      {/* Final CTA */}
-      <div className="border-t border-border bg-card py-24 text-center">
-        <div className="w-full px-6 md:px-10 lg:px-16">
-          <h2 className="text-5xl font-sans font-black mb-4">Your voice. Ready in 3 minutes.</h2>
-          <p className="text-lg text-muted-foreground mb-8">No writing prompts. No templates. Just you.</p>
-          
-          <button
-            onClick={() => setLocation("/auth#signup")}
-            className="bg-primary text-primary-foreground hover:bg-primary/90 px-12 py-5 rounded-none font-bold text-lg tracking-wide transition-all mb-4 inline-flex items-center gap-2"
-          >
-            Start for free <ArrowRight className="w-5 h-5" />
-          </button>
-          
-          <div className="mt-4">
-            <button
-              onClick={() => setLocation("/auth")}
-              className="text-muted-foreground hover:text-primary transition-colors text-sm font-bold"
-            >
-              Already have an account? Sign in →
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-  );
+import { AudioLines, Fingerprint, Layers3, Mic, Check, LockKeyhole, Users, CirclePlay } from "lucide-react";
+import "./landing.css";
+const samples=[
+ {name:"TikTok",format:"60-second script",text:"Nobody tells you how weird the first ten posts feel. You press publish, refresh the screen, and wonder if anyone cares. But that awkward stage is where you find your rhythm. Make something today. Tomorrow, make it a little better.",note:"Hook / story / call to action"},
+ {name:"X / Twitter",format:"Thread",text:"1. Your first ten posts aren't supposed to be perfect. They're supposed to teach you something.\n\n2. The best creators didn't find their voice by waiting. They found it by making things.\n\n3. Publish, pay attention, repeat.",note:"Three-part thread"},
+ {name:"LinkedIn",format:"Professional post",text:"Building in public taught me something I wish I'd learned sooner: consistency is not the same as perfection. The early work gives you feedback that planning alone never could. Start with what you know, and improve as you go.",note:"Story-led professional post"},
+ {name:"Newsletter",format:"Opening paragraph",text:"I used to think I needed to find my voice before I could start writing. Turns out, I had that backwards. The voice comes from showing up, making things, and noticing what feels like you.",note:"Editorial opening"}
+];
+export default function Landing({onNavigate}:{onNavigate?:(path:string)=>void}={}) {
+ const [,setLocation]=useLocation();
+ const go=(path:string)=>onNavigate?onNavigate(path):setLocation(path);
+ const [platform,setPlatform]=useState(0);
+ const [step,setStep]=useState(0);
+ const steps=[{title:"Teach it your voice",body:"Paste writing samples or submit a video URL. Verniq analyzes your tone, pacing, rhythm and signature phrases.",label:"Writing samples",icon:Mic},{title:"Give it an idea",body:"Bring a rough thought, a topic or a sentence. Choose where you want to publish it.",label:"One starting idea",icon:Layers3},{title:"Publish as yourself",body:"Review platform-ready content that reflects the patterns in your Voice DNA.",label:"Your own style",icon:Check}];
+ const sample=samples[platform]!;
+ return <div className="vq-landing">
+ <section className="vq-hero vq-shell">
+ <div className="vq-intro"><span className="vq-kicker"><span className="vq-dot"/> EARLY ACCESS / VOICE DNA</span><h1>Make it sound <em>like you.</em></h1><p>One idea. Your voice. Every platform. Verniq learns your writing and speaking style, then helps you create content that still feels unmistakably yours.</p><div className="vq-actions"><button className="vq-primary" data-testid="button-get-started" onClick={()=>go("/auth#signup")}>Create your Voice DNA</button><button className="vq-secondary" onClick={()=>go("/creators")}>Browse creator voices</button></div><p className="vq-small"><Check size={15}/> Free during early access. No generic templates.</p></div>
+ <div className="vq-dna-stage"><div className="vq-stage-label"><span><Fingerprint size={17}/> THE VOICE LAB</span><span>01 / YOUR DNA</span></div><div className="vq-orb" aria-hidden="true">{Array.from({length:15},(_,i)=><i key={i} style={{transform:`rotateY(${i*12}deg) rotateX(24deg)`}}/>)}</div><div className="vq-dna-core"><AudioLines size={37} strokeWidth={1.5}/><b>Voice DNA</b><span>Illustrative profile</span></div><div className="vq-trait vq-trait-one"><small>TONE</small><strong>Conversational</strong><span>Personal & direct</span></div><div className="vq-trait vq-trait-two"><small>RHYTHM</small><div className="vq-wave" aria-hidden="true">{[9,17,27,13,33,21,11,28,15,8,22,12].map((n,i)=><i key={i} style={{height:n}}/>)}</div><span>Natural cadence</span></div><div className="vq-trait vq-trait-three"><small>STYLE</small><strong>Story-led</strong><span>Short, clear sentences</span></div><span className="vq-stage-foot"><LockKeyhole size={14}/> Your identity, your creative control.</span></div>
+ </section>
+ <div className="vq-platform-strip vq-shell"><span>WRITE FOR THE PLATFORMS YOU USE</span><div>{["TikTok","X / Twitter","LinkedIn","YouTube","Newsletters"].map(n=><span key={n}>{n}</span>)}</div></div>
+ <section className="vq-work vq-shell"><div className="vq-section-head"><div><span className="vq-kicker">01 / HOW IT WORKS</span><h2>Your voice is the <em>starting point.</em></h2></div><p>From the first sample to the final draft, you stay in control.</p></div><div className="vq-workgrid"><div className="vq-steps">{steps.map((s,i)=><button key={s.title} className="vq-step" aria-pressed={step===i} onClick={()=>setStep(i)}><span className="vq-step-no">0{i+1}</span><span><strong>{s.title}</strong><span className="vq-step-body">{s.body}</span></span><s.icon size={19}/></button>)}</div><div className="vq-step-preview"><span className="vq-kicker">INTERACTIVE PRODUCT EXAMPLE</span><div className="vq-preview-content"><span className="vq-preview-icon">{step===0?<Mic size={26}/>:step===1?<Layers3 size={26}/>:<Check size={26}/>}</span><h3>{steps[step]!.label}</h3>{step===0?<><p>“I want to make complicated ideas feel simple. I like short sentences and real examples.”</p><div className="vq-tags"><span>Direct</span><span>Conversational</span><span>Clear</span></div></>:step===1?<><label>Starting idea</label><div className="vq-input-example">What I learned from my first ten posts.</div><div className="vq-tags"><span>TikTok</span><span>X / Twitter</span><span>LinkedIn</span></div></>:<><p>“Nobody tells you how weird the first ten posts feel. But that awkward stage is where you find your rhythm.”</p><div className="vq-tags"><span>Example output</span><span>Story-led</span></div></>}</div><small>Sample content for demonstration, not a live analysis.</small></div></div></section>
+ <section className="vq-demo-wrap"><div className="vq-demo vq-shell"><div className="vq-section-head"><div><span className="vq-kicker">02 / THE CONTENT STUDIO</span><h2>Same idea. <em>Different formats.</em></h2></div><p>See how one idea can become content for different platforms without losing its voice.</p></div><div className="vq-demo-grid"><div className="vq-idea"><span className="vq-kicker">THE INPUT</span><h3>“What I learned from my first ten posts.”</h3><p>Example profile: conversational, direct, story-led.</p><div className="vq-tabs" role="group" aria-label="Example platform">{samples.map((s,i)=><button key={s.name} aria-pressed={i===platform} onClick={()=>setPlatform(i)}>{s.name}</button>)}</div></div><div className="vq-output" aria-live="polite"><div className="vq-output-head"><span><AudioLines size={18}/> {sample.name}</span><span className="vq-output-tag">Sample output</span></div><small>{sample.format}</small><p>{sample.text}</p><div className="vq-output-foot"><span>{sample.note}</span><button onClick={()=>go("/create")}>Try Verniq</button></div></div></div></div></section>
+ <section className="vq-people vq-shell"><div className="vq-section-head"><div><span className="vq-kicker">03 / THE CREATOR ECONOMY</span><h2>A voice is worth <em>something.</em></h2></div><p>Build yours, or explore the styles that other creators have chosen to license.</p></div><div className="vq-people-grid"><article className="vq-photo-card"><div className="vq-photo" role="img" aria-label="Illustrative creator writing in a podcast studio" style={{backgroundImage:`url(${import.meta.env.BASE_URL}images/verniq-creator.jpg)`}}/><div className="vq-photo-caption"><span className="vq-kicker">FOR CREATORS</span><h3>License your signature style.</h3><p>Create a public profile, choose whether to list your Voice DNA, and receive payments directly to your wallet.</p><button className="vq-primary" onClick={()=>go("/profile")}>Manage your voice</button></div></article><div className="vq-people-side"><article className="vq-feature"><span className="vq-icon"><Fingerprint size={22}/></span><h3>Find a voice to learn from.</h3><p>Browse creator profiles and sample outputs. Choose a style that matches your goals while developing your own.</p><button className="vq-secondary" onClick={()=>go("/creators")}>Explore marketplace</button></article><article className="vq-feature vq-team"><span className="vq-icon"><Users size={22}/></span><h3>One voice for your whole team.</h3><p>Keep content consistent across team members with a shared brand voice.</p><button className="vq-secondary" onClick={()=>go("/org/new")}>Create a brand workspace</button></article></div></div></section>
+ <section className="vq-end vq-shell"><div className="vq-end-inner"><span className="vq-kicker">YOUR NEXT IDEA STARTS HERE</span><h2>Bring your voice <em>with you.</em></h2><p>Voice DNA, TikTok scripts and Twitter threads are unlimited during early access. Limits apply after launch.</p><div className="vq-actions"><button className="vq-primary" onClick={()=>go("/auth#signup")}>Start for free</button><button className="vq-secondary" onClick={()=>go("/auth")}>Sign in</button></div></div></section>
+ <footer className="vq-footer vq-shell"><strong>VERNIQ</strong><span>AI that writes in your voice.</span><div><button onClick={()=>go("/feed")}>Feed</button><button onClick={()=>go("/creators")}>Marketplace</button><button onClick={()=>go("/create")}>Create</button></div></footer>
+ </div>
 }

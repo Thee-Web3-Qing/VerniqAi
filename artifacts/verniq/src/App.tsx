@@ -66,10 +66,10 @@ function Layout({ children }: { children: ReactNode }) {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-background text-foreground dark grid-texture">
+    <div className="min-h-screen flex flex-col bg-background text-foreground dark grid-texture verniq-shell">
       <Show when="signed-out">
         <div className="bg-primary text-primary-foreground text-center py-2 px-4 text-xs font-mono font-bold tracking-widest uppercase">
-          ✦ Voice DNA is free during early access — unlimited TikTok scripts &amp; Twitter threads
+          Voice DNA is free during early access. Unlimited TikTok scripts &amp; Twitter threads.
         </div>
       </Show>
       
@@ -136,7 +136,7 @@ function Layout({ children }: { children: ReactNode }) {
                 Sign in
               </button>
               <button
-                className="text-sm font-medium bg-primary text-primary-foreground px-4 py-2 rounded-none hover:bg-primary/90 transition-colors"
+                className="text-sm font-medium bg-primary text-primary-foreground px-4 py-2 rounded-lg hover:bg-primary/90 transition-colors"
                 onClick={() => navigateTo("/auth#signup")}
                 data-testid="nav-get-started"
               >
@@ -146,7 +146,7 @@ function Layout({ children }: { children: ReactNode }) {
           </div>
           
           <button 
-            className="md:hidden text-foreground p-2"
+            className="md:hidden text-foreground p-2" aria-label={mobileMenuOpen ? "Close navigation" : "Open navigation"} aria-expanded={mobileMenuOpen}
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -156,7 +156,7 @@ function Layout({ children }: { children: ReactNode }) {
       
       {/* Mobile Nav */}
       {mobileMenuOpen && (
-        <div className="md:hidden fixed top-[64px] left-0 right-0 bg-background border-b border-border z-40 p-4">
+        <div className="md:hidden sticky top-16 left-0 right-0 bg-background border-b border-border z-40 p-4">
           <nav className="flex flex-col gap-4">
             <button
               className="text-sm font-bold text-left py-2 text-foreground"
@@ -209,7 +209,7 @@ function Layout({ children }: { children: ReactNode }) {
                 Sign in
               </button>
               <button
-                className="text-sm font-medium bg-primary text-primary-foreground px-4 py-3 rounded-none text-center hover:bg-primary/90 transition-colors"
+                className="text-sm font-medium bg-primary text-primary-foreground px-4 py-3 rounded-lg text-center hover:bg-primary/90 transition-colors"
                 onClick={() => navigateTo("/auth#signup")}
               >
                 Get started
